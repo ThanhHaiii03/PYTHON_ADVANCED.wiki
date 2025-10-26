@@ -3,7 +3,7 @@ Welcome to the AutoRigging wiki!
 ## Introduction
  AutoRigging is a tool for Autodesk Maya that automates the rigging process for Rigging Artists.The   primary goal is to streamline repetitive tasks by importing a pre-built and oriented skeleton, then providing options to automatically generate controls, parent them to joints, and create IK/FK systems.
 
-# Environment
+## Environment
 * OS: Windows 10/11 (Compatible with Mac & Linux but not tested)
 *  Software: Maya 2022+
 *  Renderer: Not Applicable (Renderer Independent)
