@@ -48,5 +48,6 @@ To set up a development environment and run the tool, follow these steps.
 * Connect the new UI elements to a handler method in main_ui.py that calls your new build_tail_module() function.
 * Debugging: All critical processes should log information to the Maya Script Editor. Set up a more detailed logger for advanced debugging when necessary.
 
-###Contact & Contribution ✉️
-For questions, bug reports, or feature requests, please open an Issue on the project's GitHub repository. Pull requests are welcome!
+### Contact & Contribution 
+For questions, bug reports, or feature requests, please open an Issue on the project's GitHub repository or send my mail. Pull requests are welcome!
+Mail: nhai72085@gmail.com
