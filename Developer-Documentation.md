@@ -38,7 +38,7 @@ To set up a development environment and run the tool, follow these steps.
 * The rig_builder uses the naming module to name all nodes before creating them.
 * Feedback (progress, success, or errors) is returned to the UI to be displayed to the user.
 
-### Customization & Extension 
+## Customization & Extension 
 * This project is designed to be extensible. Please follow these guidelines when contributing.
 * Code Style: The project adheres to the PEP 8 style guide. Please use an autoformatter like Black to maintain consistency.
 * Adding a New Rig Module (e.g., a Tail):
@@ -48,6 +48,6 @@ To set up a development environment and run the tool, follow these steps.
 * Connect the new UI elements to a handler method in main_ui.py that calls your new build_tail_module() function.
 * Debugging: All critical processes should log information to the Maya Script Editor. Set up a more detailed logger for advanced debugging when necessary.
 
-### Contact & Contribution 
+## Contact & Contribution 
 For questions, bug reports, or feature requests, please open an Issue on the project's GitHub repository or send my mail. Pull requests are welcome!
 Mail: nhai72085@gmail.com
