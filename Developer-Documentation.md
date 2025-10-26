@@ -1,24 +1,22 @@
-## Overview 🚀
+## Overview 
 This document provides a technical overview of the AutoRigging tool for developers. The goal of this project is to provide a modular, extensible, and performant framework for automating the character rigging process in Autodesk Maya.
 
 * Core Purpose: To automate the creation of production-ready rigs by importing pre-built skeletons and generating controls and IK/FK systems.
 
 * Technology Stack: The tool is built with Python 3 and utilizes the Maya.cmds API for scene manipulation. The user interface is developed using PySide6.
 
-## Setup & Launch 🔧
+## Setup & Launch 
 To set up a development environment and run the tool, follow these steps.
 
-* Dependencies:
+###Dependencies:
  * Autodesk Maya 2022 or newer (for Python 3 support).
 
  * PySide6 (typically bundled with recent Maya versions).
 
-* Installation:
+### Installation:
 
  * Clone this repository to your local machine.
-
  * Add the root directory of the project to your Maya script paths or copy the tool's module into your Maya scripts folder.
-
  * How to Launch: Execute the following Python code in the Maya Script Editor to launch the application. Using reload is recommended during development to ensure the latest changes are loaded.
 
 <img width="849" height="394" alt="image" src="https://github.com/user-attachments/assets/5470bd52-3846-4385-b95f-25c2a87eaf20" />
@@ -26,15 +24,8 @@ To set up a development environment and run the tool, follow these steps.
 ## Code Architecture
 ### Directory Structure:
 
-AutoRiggingTool/
-├── __init__.py         # Initializes the package and exposes the launch() function.
-├── main_ui.py          # Contains the main UI class, signal/slot connections, and event handling.
-├── core/
-│   ├── rig_builder.py  # Core logic for building the rig (creating joints, controls, constraints).
-│   └── naming.py       # Handles all naming conventions for nodes.
-└── ui/
-    └── main_window.ui  # UI layout file designed with Qt Designer.
-### Key Modules:
+[text](url)
+### Key Modules:[text](url)
 
 main_ui.py: This is the entry point for the user. It loads the .ui file, connects UI elements (buttons, sliders) to their respective functions in the core modules, and manages the overall user experience.
 
