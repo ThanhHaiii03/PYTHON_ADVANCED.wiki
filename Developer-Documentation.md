@@ -23,15 +23,15 @@ To set up a development environment and run the tool, follow these steps.
 
 ## Code Architecture
 ### Directory Structure:
-[text](url)
-AutoRiggingTool/
+[text](AutoRiggingTool/
 ├── __init__.py         # Initializes the package and exposes the launch() function.
 ├── main_ui.py          # Contains the main UI class, signal/slot connections, and event handling.
 ├── core/
 │   ├── rig_builder.py  # Core logic for building the rig (creating joints, controls, constraints).
 │   └── naming.py       # Handles all naming conventions for nodes.
 └── ui/
-    └── main_window.ui  # UI layout file designed with Qt Designer.
+    └── main_window.ui  # UI layout file designed with Qt Designer.)
+
 ### Key Modules:
 
 main_ui.py: This is the entry point for the user. It loads the .ui file, connects UI elements (buttons, sliders) to their respective functions in the core modules, and manages the overall user experience.
