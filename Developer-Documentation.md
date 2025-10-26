@@ -21,14 +21,7 @@ To set up a development environment and run the tool, follow these steps.
 
 ## Code Architecture
 ### Directory Structure:
-AutoRiggingTool/
-├── __init__.py         # Initializes the package and exposes the launch() function.
-├── main_ui.py          # Contains the main UI class, signal/slot connections, and event handling.
-├── core/
-│   ├── rig_builder.py  # Core logic for building the rig (creating joints, controls, constraints).
-│   └── naming.py       # Handles all naming conventions for nodes.
-└── ui/
-    └── main_window.ui  # UI layout file designed with Qt Designer.
+<img width="1108" height="236" alt="image" src="https://github.com/user-attachments/assets/2e76855a-0dd0-44aa-87a2-774b8bff0b2c" />
 
 ### Key Modules:
 * main_ui.py: This is the entry point for the user. It loads the .ui file, connects UI elements (buttons, sliders) to their respective functions in the core modules, and manages the overall user experience.
@@ -45,7 +38,7 @@ AutoRiggingTool/
 * The rig_builder uses the naming module to name all nodes before creating them.
 * Feedback (progress, success, or errors) is returned to the UI to be displayed to the user.
 
-### Customization & Extension ✨
+### Customization & Extension 
 * This project is designed to be extensible. Please follow these guidelines when contributing.
 * Code Style: The project adheres to the PEP 8 style guide. Please use an autoformatter like Black to maintain consistency.
 * Adding a New Rig Module (e.g., a Tail):
