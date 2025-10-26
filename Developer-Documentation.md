@@ -21,7 +21,7 @@ To set up a development environment and run the tool, follow these steps.
 
 ## Code Architecture
 ### Directory Structure:
-<img width="1103" height="260" alt="image" src="https://github.com/user-attachments/assets/f63e8cfe-2ab2-4100-bb2d-ef32b2696d16" />
+<img width="1096" height="218" alt="image" src="https://github.com/user-attachments/assets/f1397736-a05f-4758-b065-2a787a9881f5" />
 
 ### Key Modules:
 * main_ui.py: This is the entry point for the user. It loads the .ui file, connects UI elements (buttons, sliders) to their respective functions in the core modules, and manages the overall user experience.
