@@ -10,11 +10,9 @@ To set up a development environment and run the tool, follow these steps.
 
 ### Dependencies:
  * Autodesk Maya 2022 or newer (for Python 3 support).
-
  * PySide6 (typically bundled with recent Maya versions).
 
 ### Installation:
-
  * Clone this repository to your local machine.
  * Add the root directory of the project to your Maya script paths or copy the tool's module into your Maya scripts folder.
  * How to Launch: Execute the following Python code in the Maya Script Editor to launch the application. Using reload is recommended during development to ensure the latest changes are loaded.
@@ -23,22 +21,19 @@ To set up a development environment and run the tool, follow these steps.
 
 ## Code Architecture
 ### Directory Structure:
-[text](AutoRiggingTool/
+AutoRiggingTool/
 ├── __init__.py         # Initializes the package and exposes the launch() function.
 ├── main_ui.py          # Contains the main UI class, signal/slot connections, and event handling.
 ├── core/
 │   ├── rig_builder.py  # Core logic for building the rig (creating joints, controls, constraints).
 │   └── naming.py       # Handles all naming conventions for nodes.
 └── ui/
-    └── main_window.ui  # UI layout file designed with Qt Designer.)
+    └── main_window.ui  # UI layout file designed with Qt Designer.
 
 ### Key Modules:
-
-main_ui.py: This is the entry point for the user. It loads the .ui file, connects UI elements (buttons, sliders) to their respective functions in the core modules, and manages the overall user experience.
-
-core/rig_builder.py: This module contains the "engine" of the tool. It includes functions for importing skeletons, creating control hierarchies (with offset and SDK groups), setting up IK/FK systems, and applying constraints. It does not interact directly with the UI.
-
-core/naming.py: A utility module that provides consistent names for all created nodes based on predefined rules (side, type, index, etc.). This ensures the final rig is clean and easy to navigate.
+* main_ui.py: This is the entry point for the user. It loads the .ui file, connects UI elements (buttons, sliders) to their respective functions in the core modules, and manages the overall user experience.
+* core/rig_builder.py: This module contains the "engine" of the tool. It includes functions for importing skeletons, creating control hierarchies (with offset and SDK groups), setting up IK/FK systems, and applying constraints. It does not interact directly with the UI.
+* core/naming.py: A utility module that provides consistent names for all created nodes based on predefined rules (side, type, index, etc.). This ensures the final rig is clean and easy to navigate.
 
 ### Logic Flow:
 
